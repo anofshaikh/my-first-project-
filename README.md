@@ -1,2 +1,3 @@
-# my-first-project-Anofshaikh
+# my-first-project-AS
 my first GitHub project 
+author - Anof Shaikh
